@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Boudy_FurniShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-couch"></i>
+                <span>FurniShop</span>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search for products...">
+            </div>
+            
+            <div class="header-actions">
+                <button class="action-btn" id="favorites-btn">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <button class="action-btn" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="filters">
+            <h2>Filters</h2>
+            
+            <div class="filter-group">
+                <h3>Categories</h3>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="furniture" class="category-filter" checked>
+                        <label for="furniture">Furniture</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="decor" class="category-filter" checked>
+                        <label for="decor">Home Decor</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="lighting" class="category-filter" checked>
+                        <label for="lighting">Lighting</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="storage" class="category-filter" checked>
+                        <label for="storage">Storage</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Price Range</h3>
+                <div class="price-range">
+                    <input type="range" id="price-slider" min="0" max="2000" value="2000">
+                    <div class="price-range-values">
+                        <span>$0</span>
+                        <span id="price-value">$2000</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Other Filters</h3>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="favorites-filter">
+                        <label for="favorites-filter">Show Favorites Only</label>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="products" id="products-grid">
+        </main>
+    </div>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+        </div>
+        
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="total-price">$0.00</span>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="index.js">
+        
+    </script>
+</body>
+</html>
